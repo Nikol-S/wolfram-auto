@@ -1,0 +1,48 @@
+# ========== ВЫХОДНЫЕ ФАЙЛЫ ПРОГРАММЫ ==========
+/output/
+*.png
+*.csv
+*.log
+
+# ========== КЭШ PYTHON ==========
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pydebug
+
+# ========== ВИРТУАЛЬНОЕ ОКРУЖЕНИЕ ==========
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ========== СРЕДА РАЗРАБОТКИ (PyCharm) ==========
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ========== ТЕСТИРОВАНИЕ ==========
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# ========== СИСТЕМНЫЕ ФАЙЛЫ ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== ВРЕМЕННЫЕ ФАЙЛЫ ==========
+*.tmp
+*.temp
+*.log
+
+# ========== DOCKER ==========
+*.pid
+*.lock
