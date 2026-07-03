@@ -61,7 +61,7 @@ class DiagramPlotter:
 
         plt.xlabel('Поколение', fontsize=12)
         plt.ylabel('Коэффициент симметрии', fontsize=12)
-        plt.title('Анализ симметрии диаграммы', fontsize=14)
+        plt.title('Сабат Н.И. БИС-24-3 (Клеточный автомат Вольфрама) Анализ симметрии диаграммы', fontsize=14)
         plt.grid(True, alpha=0.3)
         plt.legend()
 
